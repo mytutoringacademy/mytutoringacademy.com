@@ -1,16 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>MY TUTORING ACADEMY</title>
+    <title>My Tutoring Academy | Learning with Purpose</title>
 
     <link rel="icon" type="image/png" href="./favicon.png">
 
-    <meta name="theme-color" content="#101D2B">
-    <meta name="description" content="MY TUTORING ACADEMY">
+    <meta name="theme-color" content="#13294b">
+    <meta name="description" content="My Tutoring Academy — personalised online tutoring for children and professional mentorship for teachers.">
 
     <style>
         * {
@@ -26,7 +25,25 @@
         }
 
         body {
-            background: #101D2B;
+            background: #13294b;
+        }
+
+        #loading-spinner {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            width: 56px;
+            height: 56px;
+            margin: -28px 0 0 -28px;
+            border: 6px solid rgba(255, 255, 255, 0.25);
+            border-top-color: #ffffff;
+            border-radius: 50%;
+            animation: spin 0.9s linear infinite;
+            z-index: 0;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
         }
 
         iframe {
@@ -37,18 +54,18 @@
             height: 100%;
             border: none;
             display: block;
+            z-index: 1;
         }
     </style>
 </head>
-
 <body>
-
+    <div id="loading-spinner" aria-label="Loading"></div>
     <iframe
         src="https://script.google.com/macros/s/AKfycbxrl7g7apUtn6nZ5dO9r9jS_MxJKiXRu8pKMMyzMtv2VPKDCOFvzuq4MWTjl2XO6NqJ/exec"
         title="My Tutoring Academy"
-        allow="fullscreen"
-        allowfullscreen>
+        allow="fullscreen; clipboard-write"
+        allowfullscreen
+        onload="document.getElementById('loading-spinner').style.display='none'">
     </iframe>
-
 </body>
 </html>
